@@ -1,0 +1,1 @@
+contrast	×2	span.dg	2.95:1 measured	০	(e.g. astro-1440-bn-n-Obsidian-system)

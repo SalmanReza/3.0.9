@@ -1,0 +1,102 @@
+PASS [1] en: Preferred time and Completion are both shown  — {"shown":true,"bh":315.734375,"ch":481.515625,"empty":12.046350000000004,"padTop":18.336,"minH":201.696}
+PASS [1] en: Preferred time is not stretched to the Completion card (316 vs 482)  — {"shown":true,"bh":315.734375,"ch":481.515625,"empty":12.046350000000004,"padTop":18.336,"minH":201.696}
+PASS [1] en: Preferred time keeps normal padding and a sensible min-height  — {"shown":true,"bh":315.734375,"ch":481.515625,"empty":12.046350000000004,"padTop":18.336,"minH":201.696}
+PASS [1] en: empty interior in the shorter card is modest  — {"shown":true,"bh":315.734375,"ch":481.515625,"empty":12.046350000000004,"padTop":18.336,"minH":201.696}
+PASS [1] en: no page errors
+PASS [1] bn: Preferred time and Completion are both shown  — {"shown":true,"bh":278.109375,"ch":468.734375,"empty":12.046350000000004,"padTop":18.336,"minH":201.696}
+PASS [1] bn: Preferred time is not stretched to the Completion card (278 vs 469)  — {"shown":true,"bh":278.109375,"ch":468.734375,"empty":12.046350000000004,"padTop":18.336,"minH":201.696}
+PASS [1] bn: Preferred time keeps normal padding and a sensible min-height  — {"shown":true,"bh":278.109375,"ch":468.734375,"empty":12.046350000000004,"padTop":18.336,"minH":201.696}
+PASS [1] bn: empty interior in the shorter card is modest  — {"shown":true,"bh":278.109375,"ch":468.734375,"empty":12.046350000000004,"padTop":18.336,"minH":201.696}
+PASS [1] bn: no page errors
+PASS [2] en 1280 compact=false: card widths are equal (627 vs 627)  — {"stacked":false,"aw":626.84375,"cw":626.84375,"ah":265.96875,"ch":265.96875,"sw":245.65625,"sh":245.65625,"dw":245.65625,"dh":245.65625}
+PASS [2] en 1280 compact=false: card heights are equal  — {"stacked":false,"aw":626.84375,"cw":626.84375,"ah":265.96875,"ch":265.96875,"sw":245.65625,"sh":245.65625,"dw":245.65625,"dh":245.65625}
+PASS [2] en 1280 compact=false: dials are the same size (246 vs 246)  — {"stacked":false,"aw":626.84375,"cw":626.84375,"ah":265.96875,"ch":265.96875,"sw":245.65625,"sh":245.65625,"dw":245.65625,"dh":245.65625}
+PASS [2] en 1280: no page errors
+PASS [2] en 1920 compact=false: card widths are equal (944 vs 944)  — {"stacked":false,"aw":944.15625,"cw":944.171875,"ah":358.375,"ch":358.375,"sw":335.5,"sh":335.5,"dw":335.5,"dh":335.5}
+PASS [2] en 1920 compact=false: card heights are equal  — {"stacked":false,"aw":944.15625,"cw":944.171875,"ah":358.375,"ch":358.375,"sw":335.5,"sh":335.5,"dw":335.5,"dh":335.5}
+PASS [2] en 1920 compact=false: dials are the same size (336 vs 336)  — {"stacked":false,"aw":944.15625,"cw":944.171875,"ah":358.375,"ch":358.375,"sw":335.5,"sh":335.5,"dw":335.5,"dh":335.5}
+PASS [2] en 1920: no page errors
+PASS [2] en 2560 compact=false: card widths are equal (1261 vs 1261)  — {"stacked":false,"aw":1261.140625,"cw":1261.15625,"ah":477.171875,"ch":477.171875,"sw":451.609375,"sh":451.609375,"dw":451.609375,"dh":451.609375}
+PASS [2] en 2560 compact=false: card heights are equal  — {"stacked":false,"aw":1261.140625,"cw":1261.15625,"ah":477.171875,"ch":477.171875,"sw":451.609375,"sh":451.609375,"dw":451.609375,"dh":451.609375}
+PASS [2] en 2560 compact=false: dials are the same size (452 vs 452)  — {"stacked":false,"aw":1261.140625,"cw":1261.15625,"ah":477.171875,"ch":477.171875,"sw":451.609375,"sh":451.609375,"dw":451.609375,"dh":451.609375}
+PASS [2] en 2560: no page errors
+PASS [2] en 1280 compact=true: card widths are equal (588 vs 589)  — {"stacked":false,"aw":588.484375,"cw":588.5,"ah":265.96875,"ch":265.96875,"sw":245.65625,"sh":245.65625,"dw":245.65625,"dh":245.65625}
+PASS [2] en 1280 compact=true: card heights are equal  — {"stacked":false,"aw":588.484375,"cw":588.5,"ah":265.96875,"ch":265.96875,"sw":245.65625,"sh":245.65625,"dw":245.65625,"dh":245.65625}
+PASS [2] en 1280 compact=true: dials are the same size (246 vs 246)  — {"stacked":false,"aw":588.484375,"cw":588.5,"ah":265.96875,"ch":265.96875,"sw":245.65625,"sh":245.65625,"dw":245.65625,"dh":245.65625}
+PASS [2] en 1280: no page errors
+PASS [2] en 1920 compact=true: card widths are equal (670 vs 670)  — {"stacked":false,"aw":669.546875,"cw":669.546875,"ah":358.375,"ch":358.375,"sw":335.5,"sh":335.5,"dw":335.5,"dh":335.5}
+PASS [2] en 1920 compact=true: card heights are equal  — {"stacked":false,"aw":669.546875,"cw":669.546875,"ah":358.375,"ch":358.375,"sw":335.5,"sh":335.5,"dw":335.5,"dh":335.5}
+PASS [2] en 1920 compact=true: dials are the same size (336 vs 336)  — {"stacked":false,"aw":669.546875,"cw":669.546875,"ah":358.375,"ch":358.375,"sw":335.5,"sh":335.5,"dw":335.5,"dh":335.5}
+PASS [2] en 1920: no page errors
+PASS [2] en 2560 compact=true: card widths are equal (755 vs 755)  — {"stacked":false,"aw":754.984375,"cw":755,"ah":477.171875,"ch":477.171875,"sw":451.609375,"sh":451.609375,"dw":451.609375,"dh":451.609375}
+PASS [2] en 2560 compact=true: card heights are equal  — {"stacked":false,"aw":754.984375,"cw":755,"ah":477.171875,"ch":477.171875,"sw":451.609375,"sh":451.609375,"dw":451.609375,"dh":451.609375}
+PASS [2] en 2560 compact=true: dials are the same size (452 vs 452)  — {"stacked":false,"aw":754.984375,"cw":755,"ah":477.171875,"ch":477.171875,"sw":451.609375,"sh":451.609375,"dw":451.609375,"dh":451.609375}
+PASS [2] en 2560: no page errors
+PASS [2] bn 1280 compact=false: card widths are equal (627 vs 627)  — {"stacked":false,"aw":626.84375,"cw":626.84375,"ah":265.96875,"ch":265.96875,"sw":245.65625,"sh":245.65625,"dw":245.65625,"dh":245.65625}
+PASS [2] bn 1280 compact=false: card heights are equal  — {"stacked":false,"aw":626.84375,"cw":626.84375,"ah":265.96875,"ch":265.96875,"sw":245.65625,"sh":245.65625,"dw":245.65625,"dh":245.65625}
+PASS [2] bn 1280 compact=false: dials are the same size (246 vs 246)  — {"stacked":false,"aw":626.84375,"cw":626.84375,"ah":265.96875,"ch":265.96875,"sw":245.65625,"sh":245.65625,"dw":245.65625,"dh":245.65625}
+PASS [2] bn 1280: no page errors
+PASS [2] bn 1920 compact=false: card widths are equal (944 vs 944)  — {"stacked":false,"aw":944.15625,"cw":944.171875,"ah":358.375,"ch":358.375,"sw":335.5,"sh":335.5,"dw":335.5,"dh":335.5}
+PASS [2] bn 1920 compact=false: card heights are equal  — {"stacked":false,"aw":944.15625,"cw":944.171875,"ah":358.375,"ch":358.375,"sw":335.5,"sh":335.5,"dw":335.5,"dh":335.5}
+PASS [2] bn 1920 compact=false: dials are the same size (336 vs 336)  — {"stacked":false,"aw":944.15625,"cw":944.171875,"ah":358.375,"ch":358.375,"sw":335.5,"sh":335.5,"dw":335.5,"dh":335.5}
+PASS [2] bn 1920: no page errors
+PASS [2] bn 2560 compact=false: card widths are equal (1261 vs 1261)  — {"stacked":false,"aw":1261.140625,"cw":1261.15625,"ah":477.171875,"ch":477.171875,"sw":451.609375,"sh":451.609375,"dw":451.609375,"dh":451.609375}
+PASS [2] bn 2560 compact=false: card heights are equal  — {"stacked":false,"aw":1261.140625,"cw":1261.15625,"ah":477.171875,"ch":477.171875,"sw":451.609375,"sh":451.609375,"dw":451.609375,"dh":451.609375}
+PASS [2] bn 2560 compact=false: dials are the same size (452 vs 452)  — {"stacked":false,"aw":1261.140625,"cw":1261.15625,"ah":477.171875,"ch":477.171875,"sw":451.609375,"sh":451.609375,"dw":451.609375,"dh":451.609375}
+PASS [2] bn 2560: no page errors
+PASS [2] bn 1280 compact=true: card widths are equal (588 vs 589)  — {"stacked":false,"aw":588.484375,"cw":588.5,"ah":265.96875,"ch":265.96875,"sw":245.65625,"sh":245.65625,"dw":245.65625,"dh":245.65625}
+PASS [2] bn 1280 compact=true: card heights are equal  — {"stacked":false,"aw":588.484375,"cw":588.5,"ah":265.96875,"ch":265.96875,"sw":245.65625,"sh":245.65625,"dw":245.65625,"dh":245.65625}
+PASS [2] bn 1280 compact=true: dials are the same size (246 vs 246)  — {"stacked":false,"aw":588.484375,"cw":588.5,"ah":265.96875,"ch":265.96875,"sw":245.65625,"sh":245.65625,"dw":245.65625,"dh":245.65625}
+PASS [2] bn 1280: no page errors
+PASS [2] bn 1920 compact=true: card widths are equal (670 vs 670)  — {"stacked":false,"aw":669.546875,"cw":669.546875,"ah":358.375,"ch":358.375,"sw":335.5,"sh":335.5,"dw":335.5,"dh":335.5}
+PASS [2] bn 1920 compact=true: card heights are equal  — {"stacked":false,"aw":669.546875,"cw":669.546875,"ah":358.375,"ch":358.375,"sw":335.5,"sh":335.5,"dw":335.5,"dh":335.5}
+PASS [2] bn 1920 compact=true: dials are the same size (336 vs 336)  — {"stacked":false,"aw":669.546875,"cw":669.546875,"ah":358.375,"ch":358.375,"sw":335.5,"sh":335.5,"dw":335.5,"dh":335.5}
+PASS [2] bn 1920: no page errors
+PASS [2] bn 2560 compact=true: card widths are equal (755 vs 755)  — {"stacked":false,"aw":754.984375,"cw":755,"ah":477.171875,"ch":477.171875,"sw":451.609375,"sh":451.609375,"dw":451.609375,"dh":451.609375}
+PASS [2] bn 2560 compact=true: card heights are equal  — {"stacked":false,"aw":754.984375,"cw":755,"ah":477.171875,"ch":477.171875,"sw":451.609375,"sh":451.609375,"dw":451.609375,"dh":451.609375}
+PASS [2] bn 2560 compact=true: dials are the same size (452 vs 452)  — {"stacked":false,"aw":754.984375,"cw":755,"ah":477.171875,"ch":477.171875,"sw":451.609375,"sh":451.609375,"dw":451.609375,"dh":451.609375}
+PASS [2] bn 2560: no page errors
+PASS [3] en: progress text sits in its own card  — {"card":true,"status":"Maghrib is recorded, 3 rak‘ahs.","title":"Today","blessed":true,"rewardSettings":false,"rewardVisible":false,"settingsHasReward":false}
+PASS [3] en: title is factual (Today / আজ), not praise  — Today
+PASS [4] en: no reward phrases on the home progress panel  — {"card":true,"status":"Maghrib is recorded, 3 rak‘ahs.","title":"Today","blessed":true,"rewardSettings":false,"rewardVisible":false,"settingsHasReward":false}
+PASS [4] en: Settings has no Reward phrases section  — {"hasReward":false,"hasBlessed":true}
+PASS [4] en: Blessed Reminder / Qur’an reading stays  — {"r":{"card":true,"status":"Maghrib is recorded, 3 rak‘ahs.","title":"Today","blessed":true,"rewardSettings":false,"rewardVisible":false,"settingsHasReward":false},"s":{"hasReward":false,"hasBlessed":true}}
+PASS [3] en: no page errors
+PASS [3] bn: progress text sits in its own card  — {"card":true,"status":"মাগরিব রেকর্ড হয়েছে, ৩ রাকাত।","title":"আজ","blessed":true,"rewardSettings":false,"rewardVisible":false,"settingsHasReward":false}
+PASS [3] bn: title is factual (Today / আজ), not praise  — আজ
+PASS [4] bn: no reward phrases on the home progress panel  — {"card":true,"status":"মাগরিব রেকর্ড হয়েছে, ৩ রাকাত।","title":"আজ","blessed":true,"rewardSettings":false,"rewardVisible":false,"settingsHasReward":false}
+PASS [4] bn: Settings has no Reward phrases section  — {"hasReward":false,"hasBlessed":true}
+PASS [4] bn: Blessed Reminder / Qur’an reading stays  — {"r":{"card":true,"status":"মাগরিব রেকর্ড হয়েছে, ৩ রাকাত।","title":"আজ","blessed":true,"rewardSettings":false,"rewardVisible":false,"settingsHasReward":false},"s":{"hasReward":false,"hasBlessed":true}}
+PASS [3] bn: no page errors
+PASS [5] en: every home prayer card starts collapsed  — [{"name":"Maghrib","time":"17:10 – 18:30","left":"01:02:03","expanded":false,"aria":"false","detailsHidden":true},{"name":"Awwabin","time":"17:10 – 18:30","left":"01:02:03","expanded":false,"aria":"false","detailsHidden":true},{"name":"Asr","time":"15:34 – 17:10","expanded":false,"aria":"false","detailsHidden":true}]
+PASS [5] en: a closed card shows the name and the time window; live cards also show remaining time  — [{"name":"Maghrib","time":"17:10 – 18:30","left":"01:02:03","expanded":false,"aria":"false","detailsHidden":true},{"name":"Awwabin","time":"17:10 – 18:30","left":"01:02:03","expanded":false,"aria":"false","detailsHidden":true},{"name":"Asr","time":"15:34 – 17:10","expanded":false,"aria":"false","detailsHidden":true}]
+PASS [5] en: Other voluntary prayers sits under all event cards  — {"inSlot":true,"under":true,"add":"+2 rak‘ahs","mark":"Mark Complete","h":95.21875}
+PASS [5] en: it stays compact and keeps +2 rak‘ahs and Mark Complete  — {"inSlot":true,"under":true,"add":"+2 rak‘ahs","mark":"Mark Complete","h":95.21875}
+PASS [5] en: clicking the card opens evidence, circles, Ignore and Mark Complete  — {"expanded":true,"footer":true,"mark":true}
+PASS [5] en: clicking a button inside an open card does not close it  — stayed open
+PASS [5] en: Enter expands a focused card  — {"ok":true,"key":"Awwabin"}
+PASS [5] en: the countdown page stays fully open  — {"shown":true,"ticks":true,"mark":true}
+PASS [5] en: no page errors
+PASS [5] bn: every home prayer card starts collapsed  — [{"name":"মাগরিব","time":"১৭:১০ – ১৮:৩০","left":"০১:০২:০৩","expanded":false,"aria":"false","detailsHidden":true},{"name":"আওয়াবিন","time":"১৭:১০ – ১৮:৩০","left":"০১:০২:০৩","expanded":false,"aria":"false","detailsHidden":true},{"name":"আসর","time":"১৫:৩৪ – ১৭:১০","expanded":false,"aria":"false","detailsHidden":true}]
+PASS [5] bn: a closed card shows the name and the time window; live cards also show remaining time  — [{"name":"মাগরিব","time":"১৭:১০ – ১৮:৩০","left":"০১:০২:০৩","expanded":false,"aria":"false","detailsHidden":true},{"name":"আওয়াবিন","time":"১৭:১০ – ১৮:৩০","left":"০১:০২:০৩","expanded":false,"aria":"false","detailsHidden":true},{"name":"আসর","time":"১৫:৩৪ – ১৭:১০","expanded":false,"aria":"false","detailsHidden":true}]
+PASS [5] bn: Other voluntary prayers sits under all event cards  — {"inSlot":true,"under":true,"add":"+২ রাকাত","mark":"সম্পন্ন করুন","h":95.21875}
+PASS [5] bn: it stays compact and keeps +2 rak‘ahs and Mark Complete  — {"inSlot":true,"under":true,"add":"+২ রাকাত","mark":"সম্পন্ন করুন","h":95.21875}
+PASS [5] bn: clicking the card opens evidence, circles, Ignore and Mark Complete  — {"expanded":true,"footer":true,"mark":true}
+PASS [5] bn: clicking a button inside an open card does not close it  — stayed open
+PASS [5] bn: Enter expands a focused card  — {"ok":true,"key":"আওয়াবিন"}
+PASS [5] bn: the countdown page stays fully open  — {"shown":true,"ticks":true,"mark":true}
+PASS [5] bn: no page errors
+PASS [6] en: Awwabin is among the live cards  — {"present":true,"labels":["2","4","6"],"extra":false}
+PASS [6] en: Awwabin circles are 2, 4 and 6  — ["2","4","6"]
+PASS [6] en: Awwabin has no “more than 12 rak‘ahs” box  — {"present":true,"labels":["2","4","6"],"extra":false}
+PASS [6] en: countdown Completion has 2, 4, 6 and no extra box  — {"labels":["2","4","6"],"extra":false}
+PASS [6] en: no page errors
+PASS [6] bn: Awwabin is among the live cards  — {"present":true,"labels":["২","৪","৬"],"extra":false}
+PASS [6] bn: Awwabin circles are 2, 4 and 6  — ["২","৪","৬"]
+PASS [6] bn: Awwabin has no “more than 12 rak‘ahs” box  — {"present":true,"labels":["২","৪","৬"],"extra":false}
+PASS [6] bn: countdown Completion has 2, 4, 6 and no extra box  — {"labels":["২","৪","৬"],"extra":false}
+PASS [6] bn: no page errors
+PASS [7] en: version label is v3.0.9  — v3.0.9
+PASS [7] bn: version label is v৩.০.৯  — v৩.০.৯
+
+100 passed, 0 failed

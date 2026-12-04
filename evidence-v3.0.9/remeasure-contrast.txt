@@ -1,0 +1,12 @@
+PASS astro-1920-bn-n-Linen-kalpurush (all contrast >= 3:1)
+PASS astro-1920-bn-n-Linen-hind (all contrast >= 3:1)
+PASS astro-1920-en-n-Linen-system (all contrast >= 3:1)
+PASS astro-1280-bn-n-Ivory-kalpurush (all contrast >= 3:1)
+PASS astro-1280-bn-c-Sandstone-solaiman (all contrast >= 3:1)
+PASS astro-1440-bn-n-Dawn Peach-tiro (all contrast >= 3:1)
+PASS astro-1920-en-n-Ivory-plex (all contrast >= 3:1)
+PASS astro-768-bn-n-Linen-kalpurush (all contrast >= 3:1)
+PASS astro-1440-bn-n-Obsidian-system (all contrast >= 3:1)
+PASS astro-1440-bn-n-Obsidian-hind (all contrast >= 3:1)
+
+10 configs clear, 0 still under 3:1

@@ -1,0 +1,7 @@
+contrast	×1	div.eyebrow	2.03:1 measured	এখনকার ও পরবর্তী নামাজ	(e.g. astro-1920-bn-n-Linen-kalpurush)
+contrast	×1	div.eyebrow	2.02:1 measured	এখন	(e.g. astro-1920-bn-n-Linen-kalpurush)
+contrast	×1	p.muted	2.08:1 measured	১১:৫১ – ১৫:৩৪ · বাকি	(e.g. astro-1920-bn-n-Linen-kalpurush)
+contrast	×1	div.eyebrow	2.06:1 measured	পরবর্তী	(e.g. astro-1920-bn-n-Linen-kalpurush)
+contrast	×1	p.muted	2.06:1 measured	শুরু ১৫:৩৪ · আর	(e.g. astro-1920-bn-n-Linen-kalpurush)
+contrast	×1	div.eyebrow	2.77:1 measured	স্থানাঙ্ক	(e.g. astro-1920-bn-n-Linen-kalpurush)
+contrast	×1	div.eyebrow	2.26:1 measured	যন্ত্র নিয়ন্ত্রণ	(e.g. astro-1920-bn-n-Linen-kalpurush)

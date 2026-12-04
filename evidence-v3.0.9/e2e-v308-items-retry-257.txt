@@ -1,0 +1,52 @@
+PASS [2] en 1280px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":2,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 1280px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 1280: no page errors
+PASS [2] en 768px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":5,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":2,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 768px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":5,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 768: no page errors
+PASS [2] en 420px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 420px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 420: no page errors
+PASS [2] en 1920px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 1920px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 1920: no page errors
+PASS [2] bn 1280px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":2,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 1280px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 1280: no page errors
+PASS [2] bn 768px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":5,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":2,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 768px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":5,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 768: no page errors
+PASS [2] bn 420px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 420px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 420: no page errors
+PASS [2] bn 1920px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 1920px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 1920: no page errors
+PASS [5] en: ticking the recovered Isha Sunnah/Nafl saves them to the record at once (no Mark Complete), marked late  — {"clicked":4,"s":{"isha_after":true},"n":{"isha_before":true,"isha_nafl":true},"late":{"nafl:isha_before":true,"sunnah:isha_after":true,"nafl:isha_nafl":true}}
+PASS [5] en: a tick saved by this recovery can be taken back on the same card  — {"isha_nafl":true}
+PASS [5] en: the Prayer record page lists the recovered Sunnah with "recorded after its time"  — OBLIGATORY PRAYER Isha Glorify your Lord with praise, and in the hours of the night. Qur’an 20:130 Isha Rak‘ahs: 4 Sunnah ghayr mu’akkadah + 4 Fard + 2 Sunnah mu’akkadah + 3 Witr wajib In Hanafi practice, pray four Fard, two regular Sunnah, then three Witr (wajib). The earlier four Sunnah are ghay
+PASS [5] en: the week view counts it (Monday, 23 November 2026: 5/5 Fard, Sunnah 1/5, Nafl 1/5, voluntary 0/5)  — Monday, 23 November 2026: 5/5 Fard, Sunnah 1/5, Nafl 1/5, voluntary 0/5 | Monday, 23 November 2026: 5/5 Fard, Sunnah 1/5, Nafl 1/5, voluntary 0/5
+PASS [5] en: a recovered Duha tick is in the record (2 rak‘ahs, late) and survives a restart without Mark Complete  — {"v":{"duha":true},"k":{"duha":2},"late":{"sunnah:isha_after":true,"nafl:isha_nafl":true,"voluntary:duha":true}}
+PASS [5] en: Mark Complete closes the recovered card and keeps what was saved  — {"closed":{"voluntary:duha":true},"rakahs":{"duha":2},"stillOpen":[]}
+PASS [5] en: "+2 rak‘ahs" on a recovered Other voluntary card saves 4 rak‘ahs at once, marked late  — {"o":4,"e":[{"at":null,"rakahs":4}]}
+PASS [5] en: Mark Complete there does not add the rak‘ahs twice  — {"o":4,"e":[{"at":null,"rakahs":4}]}
+PASS [5] en: no page errors
+PASS [5] en: recovery offers the Sunnah of today's Fajr once its card is closed  — parts|fajr|2026-11-24
+PASS [5] en: and the Fajr Sunnah is recorded at once, marked late  — {"fard":{"fajr":true},"closed":{"fard:fajr":true},"voluntary":{},"sunnah":{"fajr_before":true},"late":{"sunnah:fajr_before":true}}
+PASS [5] en today: no page errors
+PASS [5] bn: ticking the recovered Isha Sunnah/Nafl saves them to the record at once (no Mark Complete), marked late  — {"clicked":4,"s":{"isha_after":true},"n":{"isha_before":true,"isha_nafl":true},"late":{"nafl:isha_before":true,"sunnah:isha_after":true,"nafl:isha_nafl":true}}
+PASS [5] bn: a tick saved by this recovery can be taken back on the same card  — {"isha_nafl":true}
+PASS [5] bn: the Prayer record page lists the recovered Sunnah with "সময়ের পরে রেকর্ড"  — ফরজ ইশা তোমার রবের প্রশংসাসহ তাসবিহ করো, আর রাতের প্রহরগুলোতেও। কুরআন ২০:১৩০ ইশা রাকাত: ৪ রাকাত সুন্নাতে গায়রে মুয়াক্কাদা + ৪ রাকাত ফরজ + ২ রাকাত সুন্নাতে মুয়াক্কাদা + ৩ রাকাত ওয়াজিব বিতর হানাফি মতে চার রাকাত ফরজ, দুই রাকাত সুন্নাত এবং তিন রাকাত ওয়াজিব বিতর আদায় করুন। তবে মুসল্লিরা ছাড়া, য
+PASS [5] bn: the week view counts it (সোমবার, ২৩ নভেম্বর, ২০২৬: ৫/৫ ফরজ, সুন্নাত ১/৫, নফল ১/৫, নফল ইভেন্ট ০/৫)  — সোমবার, ২৩ নভেম্বর, ২০২৬: ৫/৫ ফরজ, সুন্নাত ১/৫, নফল ১/৫, নফল ইভেন্ট ০/৫ | সোমবার, ২৩ নভেম্বর, ২০২৬: ৫/৫ ফরজ, সুন্নাত ১/৫, নফল ১/৫, নফল ইভেন্ট ০/৫
+PASS [5] bn: a recovered Duha tick is in the record (2 rak‘ahs, late) and survives a restart without Mark Complete  — {"v":{"duha":true},"k":{"duha":2},"late":{"sunnah:isha_after":true,"nafl:isha_nafl":true,"voluntary:duha":true}}
+PASS [5] bn: Mark Complete closes the recovered card and keeps what was saved  — {"closed":{"voluntary:duha":true},"rakahs":{"duha":2},"stillOpen":[]}
+PASS [5] bn: "+2 rak‘ahs" on a recovered Other voluntary card saves 4 rak‘ahs at once, marked late  — {"o":4,"e":[{"at":null,"rakahs":4}]}
+PASS [5] bn: Mark Complete there does not add the rak‘ahs twice  — {"o":4,"e":[{"at":null,"rakahs":4}]}
+PASS [5] bn: no page errors
+PASS [5] bn: recovery offers the Sunnah of today's Fajr once its card is closed  — parts|fajr|2026-11-24
+PASS [5] bn: and the Fajr Sunnah is recorded at once, marked late  — {"fard":{"fajr":true},"closed":{"fard:fajr":true},"voluntary":{},"sunnah":{"fajr_before":true},"late":{"sunnah:fajr_before":true}}
+PASS [5] bn today: no page errors
+PASS [7] en: version label v3.0.9  — v3.0.9
+PASS [7] bn: version label v৩.০.৯  — v৩.০.৯
+
+50 passed, 0 failed

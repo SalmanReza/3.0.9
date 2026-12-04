@@ -1,0 +1,51 @@
+[
+ {
+  "cfg": "astro-1920-bn-n-Linen-kalpurush",
+  "type": "contrast",
+  "what": "2.03:1 measured",
+  "text": "এখনকার ও পরবর্তী নামাজ",
+  "sel": "div.eyebrow"
+ },
+ {
+  "cfg": "astro-1920-bn-n-Linen-kalpurush",
+  "type": "contrast",
+  "what": "2.02:1 measured",
+  "text": "এখন",
+  "sel": "div.eyebrow"
+ },
+ {
+  "cfg": "astro-1920-bn-n-Linen-kalpurush",
+  "type": "contrast",
+  "what": "2.08:1 measured",
+  "text": "১১:৫১ – ১৫:৩৪ · বাকি",
+  "sel": "p.muted"
+ },
+ {
+  "cfg": "astro-1920-bn-n-Linen-kalpurush",
+  "type": "contrast",
+  "what": "2.06:1 measured",
+  "text": "পরবর্তী",
+  "sel": "div.eyebrow"
+ },
+ {
+  "cfg": "astro-1920-bn-n-Linen-kalpurush",
+  "type": "contrast",
+  "what": "2.06:1 measured",
+  "text": "শুরু ১৫:৩৪ · আর",
+  "sel": "p.muted"
+ },
+ {
+  "cfg": "astro-1920-bn-n-Linen-kalpurush",
+  "type": "contrast",
+  "what": "2.77:1 measured",
+  "text": "স্থানাঙ্ক",
+  "sel": "div.eyebrow"
+ },
+ {
+  "cfg": "astro-1920-bn-n-Linen-kalpurush",
+  "type": "contrast",
+  "what": "2.26:1 measured",
+  "text": "যন্ত্র নিয়ন্ত্রণ",
+  "sel": "div.eyebrow"
+ }
+]
