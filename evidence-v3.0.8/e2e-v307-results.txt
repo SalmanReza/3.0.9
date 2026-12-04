@@ -1,0 +1,120 @@
+PASS [A] en 08:00: every prayer event card (6) has Ignore left of Mark Complete, labelled Ignore  — [{"name":"Ishraq / Duha","late":false,"recovery":false,"head":"","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Isha","late":true,"recovery":false,"head":"Record previous prayer","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Qiyam al-Layl","late":true,"recovery":false,"head":"Record previous prayer","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Witr","late":true,"recov
+PASS [A] en: a voluntary card (Duha) carries Ignore  — [{"name":"Ishraq / Duha","late":false,"recovery":false,"head":"","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Isha","late":true,"recovery":false,"head":"Record previous prayer","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Qiyam al-Layl","late":true,"recovery":false,"head":"Record previous prayer","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Witr","late":true,"recov
+PASS [A] en 14:00: every prayer event card (3) has Ignore left of Mark Complete, labelled Ignore  — [{"name":"Dhuhr","late":false,"recovery":false,"head":"","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Fajr","late":true,"recovery":false,"head":"Record previous prayer","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Ishraq / Duha","late":true,"recovery":false,"head":"Record previous prayer","ignore":true,"order":1,"ignoreText":"Ignore"}]
+PASS [A] en: Fard and the Record previous prayer card both carry Ignore  — [{"name":"Dhuhr","late":false,"recovery":false,"head":"","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Fajr","late":true,"recovery":false,"head":"Record previous prayer","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Ishraq / Duha","late":true,"recovery":false,"head":"Record previous prayer","ignore":true,"order":1,"ignoreText":"Ignore"}]
+PASS [A] en: Ignore hides the Dhuhr card and leaves an "Ignored" note with Undo  — Ignored: DhuhrUndo
+PASS [A] en: it records nothing (record.ignored only, no fard, no closed) and progress is unchanged  — {"fard":{},"voluntary":{},"ignored":{"fard:dhuhr":true}}
+PASS [A] en: still hidden after a restart
+PASS [A] en: the clock page completion card shows the ignored note (with Undo)
+PASS [A] en: Undo brings the card back and clears the flag  — {"fard":{},"voluntary":{}}
+PASS [A] en: the countdown page completion row has Ignore left of Mark Complete  — {"text":"Ignore","left":true}
+PASS [A] en: Ignore on the countdown page hides its completion controls and shows Undo  — {"note":true,"mark":false}
+PASS [A] en: Undo on the countdown page brings Mark Complete back
+PASS [A] en: the clock page COMPLETION card has Ignore  — Ignore
+PASS [A] en: Ignore on the clock page sets the flag
+PASS [A] en: backup merge unites ignored flags; migration keeps only true flags  — {"merged":{"fard:dhuhr":true,"voluntary:duha":true},"sane":{"fard:asr":true}}
+PASS [A] en: no page errors
+PASS [A] en: the next day's Dhuhr is shown (an ignore lasts only for that event)  — [{"name":"Dhuhr","late":false,"recovery":false,"head":"","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Fajr","late":true,"recovery":false,"head":"Record previous prayer","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Ishraq / Duha","late":true,"recovery":false,"head":"Record previous prayer","ignore":true,"order":1,"ignoreText":"Ignore"}]
+PASS [A] bn 08:00: every prayer event card (6) has Ignore left of Mark Complete, labelled উপেক্ষা করুন  — [{"name":"ইশরাক / দুহা","late":false,"recovery":false,"head":"","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"ইশা","late":true,"recovery":false,"head":"আগের নামাজ রেকর্ড করুন","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"কিয়ামুল লাইল","late":true,"recovery":false,"head":"আগের নামাজ রেকর্ড করুন","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"বিতর","l
+PASS [A] bn: a voluntary card (Duha) carries Ignore  — [{"name":"ইশরাক / দুহা","late":false,"recovery":false,"head":"","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"ইশা","late":true,"recovery":false,"head":"আগের নামাজ রেকর্ড করুন","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"কিয়ামুল লাইল","late":true,"recovery":false,"head":"আগের নামাজ রেকর্ড করুন","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"বিতর","l
+PASS [A] bn 14:00: every prayer event card (3) has Ignore left of Mark Complete, labelled উপেক্ষা করুন  — [{"name":"যোহর","late":false,"recovery":false,"head":"","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"ফজর","late":true,"recovery":false,"head":"আগের নামাজ রেকর্ড করুন","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"ইশরাক / দুহা","late":true,"recovery":false,"head":"আগের নামাজ রেকর্ড করুন","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"}]
+PASS [A] bn: Fard and the Record previous prayer card both carry Ignore  — [{"name":"যোহর","late":false,"recovery":false,"head":"","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"ফজর","late":true,"recovery":false,"head":"আগের নামাজ রেকর্ড করুন","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"ইশরাক / দুহা","late":true,"recovery":false,"head":"আগের নামাজ রেকর্ড করুন","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"}]
+PASS [A] bn: Ignore hides the Dhuhr card and leaves an "উপেক্ষা করা হয়েছে" note with ফিরিয়ে আনুন  — উপেক্ষা করা হয়েছে: যোহরফিরিয়ে আনুন
+PASS [A] bn: it records nothing (record.ignored only, no fard, no closed) and progress is unchanged  — {"fard":{},"voluntary":{},"ignored":{"fard:dhuhr":true}}
+PASS [A] bn: still hidden after a restart
+PASS [A] bn: the clock page completion card shows the ignored note (with Undo)
+PASS [A] bn: Undo brings the card back and clears the flag  — {"fard":{},"voluntary":{}}
+PASS [A] bn: the countdown page completion row has Ignore left of Mark Complete  — {"text":"উপেক্ষা করুন","left":true}
+PASS [A] bn: Ignore on the countdown page hides its completion controls and shows Undo  — {"note":true,"mark":false}
+PASS [A] bn: Undo on the countdown page brings Mark Complete back
+PASS [A] bn: the clock page COMPLETION card has Ignore  — উপেক্ষা করুন
+PASS [A] bn: Ignore on the clock page sets the flag
+PASS [A] bn: backup merge unites ignored flags; migration keeps only true flags  — {"merged":{"fard:dhuhr":true,"voluntary:duha":true},"sane":{"fard:asr":true}}
+PASS [A] bn: no new English text on the home page
+PASS [A] bn: no page errors
+PASS [A] bn: the next day's Dhuhr is shown (an ignore lasts only for that event)  — [{"name":"যোহর","late":false,"recovery":false,"head":"","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"ফজর","late":true,"recovery":false,"head":"আগের নামাজ রেকর্ড করুন","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"ইশরাক / দুহা","late":true,"recovery":false,"head":"আগের নামাজ রেকর্ড করুন","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"}]
+PASS [B] en: with the Fajr just before not recorded, recovery says "The Fard prayer just before it…"  — Not available. The Fard prayer just before it must already be recorded.
+PASS [B] en: one recorded Fard just before (Fajr) is enough; Isha of the day before is offered  — {"status":"I performed this prayer but forgot to record it.","open":true,"options":["parts|fajr|2026-11-24","voluntary|tahajjud|2026-11-23","other|other|2026-11-23","fard|isha|2026-11-23","voluntary|qiyam|2026-11-23","voluntary|witr|2026-11-23","parts|maghrib|2026-11-23","voluntary|awwabin|2026-11-23","parts|asr|2026-11-23","parts|dhuhr|2026-11-23","voluntary|duha|2026-11-23","parts|fajr|2026-11-2
+PASS [B] en: the Fard path records it directly as before  — {"fajr":true,"dhuhr":true,"asr":true,"maghrib":true,"isha":true}
+PASS [B] en: no page errors
+PASS [B] bn: with the Fajr just before not recorded, recovery says "ঠিক আগের ফরজ…"  — এখন আনা যাবে না। ঠিক আগের ফরজ নামাজটি আগে থেকে রেকর্ড থাকতে হবে।
+PASS [B] bn: one recorded Fard just before (Fajr) is enough; Isha of the day before is offered  — {"status":"আমি এই নামাজ পড়েছি, কিন্তু রেকর্ড করতে ভুলে গেছি।","open":true,"options":["parts|fajr|2026-11-24","voluntary|tahajjud|2026-11-23","other|other|2026-11-23","fard|isha|2026-11-23","voluntary|qiyam|2026-11-23","voluntary|witr|2026-11-23","parts|maghrib|2026-11-23","voluntary|awwabin|2026-11-23","parts|asr|2026-11-23","parts|dhuhr|2026-11-23","voluntary|duha|2026-11-23","parts|fajr|2026-11
+PASS [B] bn: the Fard path records it directly as before  — {"fajr":true,"dhuhr":true,"asr":true,"maghrib":true,"isha":true}
+PASS [B] bn: no page errors
+PASS [C] en: Savar coordinates show "near Savar, BD" on the second line  — near Savar, BD
+PASS [C] en: after saving Makkah coordinates the line reads near Makkah, SA  — near Makkah, SA
+PASS [C] en: mid-ocean coordinates show coordinates only
+PASS [C] en: the town data is a local module (no network request for it); CSP unchanged
+PASS [C] en: About credits GeoNames (CC BY 4.0)  — Town and city names: GeoNames (geonames.org), the cities15000 list (cities with more than 15,000 people, or capitals), licensed under CC BY 4.0. A trimmed copy is stored in the app; the nearest town to the saved coordinates is looked up on this device, never online.
+PASS [C] en: no page errors
+PASS [C] bn: Savar coordinates show "Savar, BD-এর কাছে" on the second line  — Savar, BD-এর কাছে
+PASS [C] bn: after saving Makkah coordinates the line reads Makkah, SA-এর কাছে  — Makkah, SA-এর কাছে
+PASS [C] bn: mid-ocean coordinates show coordinates only
+PASS [C] bn: the town data is a local module (no network request for it); CSP unchanged
+PASS [C] bn: About credits GeoNames (CC BY 4.0)  — শহর ও নগরের নাম: GeoNames (geonames.org)-এর cities15000 তালিকা (১৫,০০০-এর বেশি মানুষের শহর বা রাজধানী), CC BY 4.0 লাইসেন্সের আওতায়। তালিকার ছোট একটি কপি অ্যাপে রাখা আছে; সংরক্ষিত স্থানাঙ্কের সবচেয়ে কাছের শহর এই ডিভাইসেই খোঁজা হয়, কখনো অনলাইনে নয়।
+PASS [C] bn: no page errors
+PASS [D] en Zawal: the clock page shows its status, countdown and cards and the glide runs (4 animations; longest frame 17 ms in headless Chrome)  — {"expanded":true,"anims":4,"left":283,"right":157,"cards":338,"count":"00:08:37","maxFrame":17} → 00:08:36
+PASS [D] en Zawal: no page errors
+PASS [D] en sunrise: the clock page shows its status, countdown and cards and the glide runs (4 animations; longest frame 17 ms in headless Chrome)  — {"expanded":true,"anims":4,"left":285,"right":159,"cards":338,"count":"00:13:21","maxFrame":17} → 00:13:20
+PASS [D] en sunrise: no page errors
+PASS [D] en before sunset: the clock page shows its status, countdown and cards and the glide runs (4 animations; longest frame 67 ms in headless Chrome)  — {"expanded":true,"anims":4,"left":335,"right":165,"cards":357,"count":"00:10:54","maxFrame":67} → 00:10:52
+PASS [D] en before sunset: no page errors
+PASS [D] en normal: the clock page shows its status, countdown and cards and the glide runs (4 animations; longest frame 50 ms in headless Chrome)  — {"expanded":true,"anims":4,"left":266,"right":148,"cards":345,"count":"01:35:06","maxFrame":50} → 01:35:05
+PASS [D] en normal: no page errors
+PASS [D] bn Zawal: the clock page shows its status, countdown and cards and the glide runs (4 animations; longest frame 33 ms in headless Chrome)  — {"expanded":true,"anims":4,"left":246,"right":144,"cards":322,"count":"০০:০৮:৩৭","maxFrame":33} → ০০:০৮:৩৬
+PASS [D] bn Zawal: no page errors
+PASS [D] bn sunrise: the clock page shows its status, countdown and cards and the glide runs (4 animations; longest frame 33 ms in headless Chrome)  — {"expanded":true,"anims":4,"left":248,"right":146,"cards":322,"count":"০০:১৩:২১","maxFrame":33} → ০০:১৩:২০
+PASS [D] bn sunrise: no page errors
+PASS [D] bn before sunset: the clock page shows its status, countdown and cards and the glide runs (4 animations; longest frame 17 ms in headless Chrome)  — {"expanded":true,"anims":4,"left":276,"right":152,"cards":290,"count":"০০:১০:৫৩","maxFrame":17} → ০০:১০:৫২
+PASS [D] bn before sunset: no page errors
+PASS [D] bn normal: the clock page shows its status, countdown and cards and the glide runs (4 animations; longest frame 33 ms in headless Chrome)  — {"expanded":true,"anims":4,"left":236,"right":143,"cards":335,"count":"০১:৩৫:০৬","maxFrame":33} → ০১:৩৫:০৫
+PASS [D] bn normal: no page errors
+PASS [E] hovering the home astrolabe scales its SVG to 1.025 with a shadow  — {"t":"matrix(1.025, 0, 0, 1.025, 0, 0)","f":"drop-shadow(rgba(0, 0, 0, 0.4) 0px 7.4064px 16.6644px)","tr":"transform, filter"} clock 0.35s, 0.3s
+PASS [E] no enlarge while Rotate is on  — none
+PASS [E] en: no page errors
+PASS [F] Obsidian: the app ring matches the mockup pixel for pixel within tolerance (0 of 78400 pixels differ)  — {"bad":0,"total":78400,"sizeEqual":true}
+PASS [F] Pearl Mint: the app ring matches the mockup pixel for pixel within tolerance (0 of 78400 pixels differ)  — {"bad":0,"total":78400,"sizeEqual":true}
+PASS [F] Obsidian (dark): four Fard → ring rgb(247, 244, 236); five Fard → disc rgb(247, 244, 236), square ends, no filters, no ring animations  — {"fard":"rgb(247, 244, 236)","disc":"rgb(247, 244, 236)","cap":"butt","filters":0,"anims":0,"mode":"dark"}
+PASS [F] Obsidian: no page errors
+PASS [F] Pearl Mint (light): four Fard → ring rgb(47, 107, 216); five Fard → disc rgb(47, 107, 216), square ends, no filters, no ring animations  — {"fard":"rgb(47, 107, 216)","disc":"rgb(47, 107, 216)","cap":"butt","filters":0,"anims":0,"mode":"light"}
+PASS [F] Pearl Mint: no page errors
+PASS [F] Mist Blue (light): four Fard → ring rgb(47, 107, 216); five Fard → disc rgb(47, 107, 216), square ends, no filters, no ring animations  — {"fard":"rgb(47, 107, 216)","disc":"rgb(47, 107, 216)","cap":"butt","filters":0,"anims":0,"mode":"light"}
+PASS [F] Mist Blue: no page errors
+PASS [F] Sky Lilac (light): four Fard → ring rgb(47, 107, 216); five Fard → disc rgb(47, 107, 216), square ends, no filters, no ring animations  — {"fard":"rgb(47, 107, 216)","disc":"rgb(47, 107, 216)","cap":"butt","filters":0,"anims":0,"mode":"light"}
+PASS [F] Sky Lilac: no page errors
+PASS [F] the ring SVG is not rebuilt by the clock tick (same node after 2.5 s)
+PASS [G] en: an ended, unrecorded Fajr is listed under "Record previous prayer" automatically  — [{"name":"Dhuhr","late":false,"recovery":false,"head":"","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Fajr","late":true,"recovery":false,"head":"Record previous prayer","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Ishraq / Duha","late":true,"recovery":false,"head":"Record previous prayer","ignore":true,"order":1,"ignoreText":"Ignore"}]
+PASS [G] en: Mark Complete there records Fajr marked "recorded after its time"  — {"fard":{"fajr":true},"late":{"fard:fajr":true,"sunnah:fajr_before":true}}
+PASS [G] en automatic: no page errors
+PASS [G] en: recovery lists the locked Duha, the Fajr Sunnah/Nafl parts and Other voluntary prayers of 2026-11-23  — parts|fajr|2026-11-24,voluntary|tahajjud|2026-11-23,other|other|2026-11-23,parts|isha|2026-11-23,voluntary|qiyam|2026-11-23,voluntary|witr|2026-11-23,parts|maghrib|2026-11-23,voluntary|awwabin|2026-11-23,parts|asr|2026-11-23,parts|dhuhr|2026-11-23,voluntary|duha|2026-11-23,parts|fajr|2026-11-23,voluntary|tahajjud|2026-11-22,other|other|2026-11-22,fard|isha|2026-11-22,voluntary|qiyam|2026-11-22,vol
+PASS [G] en: the Duha card opens under Record previous prayer, marked as recovery, with Ignore and Mark Complete  — [{"name":"Dhuhr","late":false,"recovery":false,"head":"","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Ishraq / Duha","late":true,"recovery":true,"head":"Record previous prayer · Recovery","ignore":true,"order":1,"ignoreText":"Ignore"},{"name":"Ishraq / Duha","late":true,"recovery":false,"head":"Record previous prayer","ignore":true,"order":1,"ignoreText":"Ignore"}]
+PASS [G] en: Mark Complete records Duha on 2026-11-23, marked "recorded after its time"; the card leaves  — {"v":{"duha":true},"late":{"voluntary:duha":true}}
+PASS [G] en: the Fajr Sunnah opens by recovery and is recorded late; the Fard is unchanged  — {"partsOk":true,"s":{"dhuhr_before":true,"fajr_before":true},"late":{"voluntary:duha":true,"sunnah:fajr_before":true}}
+PASS [G] en: Other voluntary prayers of 2026-11-23 get 2 rak‘ahs, marked late  — {"fard":{"fajr":true,"dhuhr":true,"asr":true,"maghrib":true,"isha":true},"sunnah":{"dhuhr_before":true,"fajr_before":true},"voluntary":{"duha":true},"locked":{"fard:fajr":1,"fard:dhuhr":1,"fard:asr":1,"fard:maghrib":1,"fard:isha":1,"sunnah:dhuhr_before":1,"voluntary:duha":1,"sunnah:fajr_before":1},"late":{"voluntary:duha":true,"sunnah:fajr_before":true,"voluntary:other_nafl":true},"at":{"voluntary
+PASS [G] en recovery: no page errors
+PASS [G] bn: an ended, unrecorded Fajr is listed under "আগের নামাজ রেকর্ড করুন" automatically  — [{"name":"যোহর","late":false,"recovery":false,"head":"","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"ফজর","late":true,"recovery":false,"head":"আগের নামাজ রেকর্ড করুন","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"ইশরাক / দুহা","late":true,"recovery":false,"head":"আগের নামাজ রেকর্ড করুন","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"}]
+PASS [G] bn: Mark Complete there records Fajr marked "recorded after its time"  — {"fard":{"fajr":true},"late":{"fard:fajr":true,"sunnah:fajr_before":true}}
+PASS [G] bn automatic: no page errors
+PASS [G] bn: recovery lists the locked Duha, the Fajr Sunnah/Nafl parts and Other voluntary prayers of 2026-11-23  — parts|fajr|2026-11-24,voluntary|tahajjud|2026-11-23,other|other|2026-11-23,parts|isha|2026-11-23,voluntary|qiyam|2026-11-23,voluntary|witr|2026-11-23,parts|maghrib|2026-11-23,voluntary|awwabin|2026-11-23,parts|asr|2026-11-23,parts|dhuhr|2026-11-23,voluntary|duha|2026-11-23,parts|fajr|2026-11-23,voluntary|tahajjud|2026-11-22,other|other|2026-11-22,fard|isha|2026-11-22,voluntary|qiyam|2026-11-22,vol
+PASS [G] bn: the Duha card opens under Record previous prayer, marked as recovery, with Ignore and Mark Complete  — [{"name":"যোহর","late":false,"recovery":false,"head":"","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"ইশরাক / দুহা","late":true,"recovery":true,"head":"আগের নামাজ রেকর্ড করুন · পুনরুদ্ধার","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"},{"name":"ইশরাক / দুহা","late":true,"recovery":false,"head":"আগের নামাজ রেকর্ড করুন","ignore":true,"order":1,"ignoreText":"উপেক্ষা করুন"}]
+PASS [G] bn: Mark Complete records Duha on 2026-11-23, marked "recorded after its time"; the card leaves  — {"v":{"duha":true},"late":{"voluntary:duha":true}}
+PASS [G] bn: the Fajr Sunnah opens by recovery and is recorded late; the Fard is unchanged  — {"partsOk":true,"s":{"dhuhr_before":true,"fajr_before":true},"late":{"voluntary:duha":true,"sunnah:fajr_before":true}}
+PASS [G] bn: Other voluntary prayers of 2026-11-23 get 2 rak‘ahs, marked late  — {"fard":{"fajr":true,"dhuhr":true,"asr":true,"maghrib":true,"isha":true},"sunnah":{"dhuhr_before":true,"fajr_before":true},"voluntary":{"duha":true},"locked":{"fard:fajr":1,"fard:dhuhr":1,"fard:asr":1,"fard:maghrib":1,"fard:isha":1,"sunnah:dhuhr_before":1,"voluntary:duha":1,"sunnah:fajr_before":1},"late":{"voluntary:duha":true,"sunnah:fajr_before":true,"voluntary:other_nafl":true},"at":{"voluntary
+PASS [G] bn: no new English text
+PASS [G] bn recovery: no page errors
+PASS [H] hour, minute and second hands are overlaid layers rotated by CSS transform with will-change: transform  — [{"wc":"transform","tf":"rotate(60deg)","pos":"absolute","same":true},{"wc":"transform","tf":"rotate(0.21deg)","pos":"absolute","same":true},{"wc":"transform","tf":"rotate(12.71deg)","pos":"absolute","same":true}]
+PASS [H] the second hand keeps sweeping  — rotate(12.71deg) → rotate(15.11deg)
+PASS [H] en: no page errors
+PASS [I] bn font "Segoe UI Variable": each live-clock digit sits in an equal cell (--dg-w 0.5920em); the clock width stays 114.6 px every second; countdown digits are all in cells  — {"widths":[114.6,114.6,114.6,114.6],"dg":"0.5920em","cells":[16.53,16.53,16.53,16.53,16.53,16.53],"counts":[{"dg":6,"digits":6},{"dg":6,"digits":6}],"font":"\"Segoe UI Variable\""}
+PASS [I] bn null: no page errors
+PASS [I] bn font "Tiro Bangla": each live-clock digit sits in an equal cell (--dg-w 0.6850em); the clock width stays 131.5 px every second; countdown digits are all in cells  — {"widths":[131.5,131.5,131.5,131.5],"dg":"0.6850em","cells":[19.14,19.14,19.14,19.14,19.14,19.14],"counts":[{"dg":6,"digits":6},{"dg":6,"digits":6}],"font":"\"Tiro Bangla\""}
+PASS [I] bn tiro: no page errors
+PASS [I] bn font "Noto Serif Bengali": each live-clock digit sits in an equal cell (--dg-w 0.6910em); the clock width stays 133.6 px every second; countdown digits are all in cells  — {"widths":[133.6,133.6,133.6,133.6],"dg":"0.6910em","cells":[19.3,19.3,19.3,19.3,19.3,19.3],"counts":[{"dg":6,"digits":6},{"dg":6,"digits":6}],"font":"\"Noto Serif Bengali\""}
+PASS [I] bn notoserif: no page errors
+PASS [I] bn: every visible clock/countdown number (12 on home, countdown page and clock page) has each digit in a cell  — [] [5,2,5]
+PASS [I] bn pages: no page errors
+PASS [I] English digits are unchanged (no cells)
+PASS [J] [changed in v3.0.8 item 7] en: version label v3.0.8  — v3.0.8
+PASS [J] [changed in v3.0.8 item 7] bn: version label v৩.০.৮  — v৩.০.৮
+
+TOTAL 118 passed, 0 failed

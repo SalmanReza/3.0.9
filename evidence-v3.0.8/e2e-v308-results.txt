@@ -1,0 +1,125 @@
+PASS [1] en 1000×700 compact: dial 148px fits the 390px card; time/date inside the border; no word split  — {"compact":true,"card":390,"dial":148,"dialInside":true,"past":[],"split":[]}
+PASS [1] en 1280×720 compact: dial 213px fits the 467px card; time/date inside the border; no word split  — {"compact":true,"card":467,"dial":213,"dialInside":true,"past":[],"split":[]}
+PASS [1] en 1366×768 compact: dial 217px fits the 477px card; time/date inside the border; no word split  — {"compact":true,"card":477,"dial":217,"dialInside":true,"past":[],"split":[]}
+PASS [1] en 1920×1080 compact: dial 243px fits the 536px card; time/date inside the border; no word split  — {"compact":true,"card":536,"dial":243,"dialInside":true,"past":[],"split":[]}
+PASS [1] en 2560×1440 compact: dial 274px fits the 604px card; time/date inside the border; no word split  — {"compact":true,"card":604,"dial":274,"dialInside":true,"past":[],"split":[]}
+PASS [1] en 820×900 compact: dial 217px fits the 803px card; time/date inside the border; no word split  — {"compact":true,"card":803,"dial":217,"dialInside":true,"past":[],"split":[]}
+PASS [1] en 420×860 compact: dial 198px fits the 404px card; time/date inside the border; no word split  — {"compact":true,"card":404,"dial":198,"dialInside":true,"past":[],"split":[]}
+PASS [1] en 1000×700 normal: dial 148px fits the 390px card; time/date inside the border; no word split  — {"compact":false,"card":390,"dial":148,"dialInside":true,"past":[],"split":[]}
+PASS [1] en 1280×720 normal: dial 219px fits the 502px card; time/date inside the border; no word split  — {"compact":false,"card":502,"dial":219,"dialInside":true,"past":[],"split":[]}
+PASS [1] en 1366×768 normal: dial 235px fits the 536px card; time/date inside the border; no word split  — {"compact":false,"card":536,"dial":235,"dialInside":true,"past":[],"split":[]}
+PASS [1] en 1920×1080 normal: dial 336px fits the 755px card; time/date inside the border; no word split  — {"compact":false,"card":755,"dial":336,"dialInside":true,"past":[],"split":[]}
+PASS [1] en 2560×1440 normal: dial 452px fits the 1009px card; time/date inside the border; no word split  — {"compact":false,"card":1009,"dial":452,"dialInside":true,"past":[],"split":[]}
+PASS [1] en 820×900 normal: dial 217px fits the 803px card; time/date inside the border; no word split  — {"compact":false,"card":803,"dial":217,"dialInside":true,"past":[],"split":[]}
+PASS [1] en 420×860 normal: dial 198px fits the 404px card; time/date inside the border; no word split  — {"compact":false,"card":404,"dial":198,"dialInside":true,"past":[],"split":[]}
+PASS [1] bn 1000×700 compact: dial 148px fits the 390px card; time/date inside the border; no word split  — {"compact":true,"card":390,"dial":148,"dialInside":true,"past":[],"split":[]}
+PASS [1] bn 1280×720 compact: dial 213px fits the 467px card; time/date inside the border; no word split  — {"compact":true,"card":467,"dial":213,"dialInside":true,"past":[],"split":[]}
+PASS [1] bn 1366×768 compact: dial 217px fits the 477px card; time/date inside the border; no word split  — {"compact":true,"card":477,"dial":217,"dialInside":true,"past":[],"split":[]}
+PASS [1] bn 1920×1080 compact: dial 243px fits the 536px card; time/date inside the border; no word split  — {"compact":true,"card":536,"dial":243,"dialInside":true,"past":[],"split":[]}
+PASS [1] bn 2560×1440 compact: dial 274px fits the 604px card; time/date inside the border; no word split  — {"compact":true,"card":604,"dial":274,"dialInside":true,"past":[],"split":[]}
+PASS [1] bn 820×900 compact: dial 217px fits the 803px card; time/date inside the border; no word split  — {"compact":true,"card":803,"dial":217,"dialInside":true,"past":[],"split":[]}
+PASS [1] bn 420×860 compact: dial 198px fits the 404px card; time/date inside the border; no word split  — {"compact":true,"card":404,"dial":198,"dialInside":true,"past":[],"split":[]}
+PASS [1] bn 1000×700 normal: dial 148px fits the 390px card; time/date inside the border; no word split  — {"compact":false,"card":390,"dial":148,"dialInside":true,"past":[],"split":[]}
+PASS [1] bn 1280×720 normal: dial 219px fits the 502px card; time/date inside the border; no word split  — {"compact":false,"card":502,"dial":219,"dialInside":true,"past":[],"split":[]}
+PASS [1] bn 1366×768 normal: dial 235px fits the 536px card; time/date inside the border; no word split  — {"compact":false,"card":536,"dial":235,"dialInside":true,"past":[],"split":[]}
+PASS [1] bn 1920×1080 normal: dial 336px fits the 755px card; time/date inside the border; no word split  — {"compact":false,"card":755,"dial":336,"dialInside":true,"past":[],"split":[]}
+PASS [1] bn 2560×1440 normal: dial 452px fits the 1009px card; time/date inside the border; no word split  — {"compact":false,"card":1009,"dial":452,"dialInside":true,"past":[],"split":[]}
+PASS [1] bn 820×900 normal: dial 217px fits the 803px card; time/date inside the border; no word split  — {"compact":false,"card":803,"dial":217,"dialInside":true,"past":[],"split":[]}
+PASS [1] bn 420×860 normal: dial 198px fits the 404px card; time/date inside the border; no word split  — {"compact":false,"card":404,"dial":198,"dialInside":true,"past":[],"split":[]}
+PASS [2] en 1280px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":2,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 1280px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 1280: no page errors
+PASS [2] en 768px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":5,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":2,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 768px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":5,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 768: no page errors
+PASS [2] en 420px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 420px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 420: no page errors
+PASS [2] en 1920px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 1920px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] en 1920: no page errors
+PASS [2] bn 1280px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":2,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 1280px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 1280: no page errors
+PASS [2] bn 768px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":5,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":2,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 768px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":5,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 768: no page errors
+PASS [2] bn 420px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 420px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 420: no page errors
+PASS [2] bn 1920px home: every card has its circles in one row, Ignore + Mark Complete below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":6,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true},{"n":3,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 1920px countdown page: "Completion & recording" circles in one row, buttons below on the right  — [{"n":4,"oneRow":true,"below":true,"ignoreLeft":true,"right":true,"inside":true}]
+PASS [2] bn 1920: no page errors
+PASS [3] en 1280px: 8 record cards, all the same height; status line at the bottom; Undo in the corner  — [{"h":610,"statusBottom":87,"gapToUndo":9,"undoCorner":true,"undoBelow":true},{"h":610,"statusBottom":87,"gapToUndo":9,"undoCorner":true,"undoBelow":true},{"h":610,"statusBottom":87,"gapToUndo":9,"undoCorner":true,"undoBelow":true},{"h":610,"statusBottom":87,"gapToUndo":9,"undoCorner":true,"undoBelow":true},{"h":610,"statusBottom":87,"gapToUndo":9,"undoCorner":true,"undoBelow":true},{"h":610,"statusBottom":87,"gapToUndo":9,"undoCorner":true,"undoBelow":true},{"h":610,"statusBottom":87,"gapToUndo
+PASS [3] en: a past day's total is not labelled today  — THIS DAY
+PASS [3] en 1280: no page errors
+PASS [3] en 1920px: 8 record cards, all the same height; status line at the bottom; Undo in the corner  — [{"h":676,"statusBottom":96,"gapToUndo":10,"undoCorner":true,"undoBelow":true},{"h":676,"statusBottom":96,"gapToUndo":10,"undoCorner":true,"undoBelow":true},{"h":676,"statusBottom":96,"gapToUndo":10,"undoCorner":true,"undoBelow":true},{"h":676,"statusBottom":96,"gapToUndo":10,"undoCorner":true,"undoBelow":true},{"h":676,"statusBottom":96,"gapToUndo":10,"undoCorner":true,"undoBelow":true},{"h":676,"statusBottom":96,"gapToUndo":10,"undoCorner":true,"undoBelow":true},{"h":676,"statusBottom":96,"gap
+PASS [3] en: a past day's total is not labelled today  — THIS DAY
+PASS [3] en 1920: no page errors
+PASS [3] en 420px: 8 record cards; status line at the bottom; Undo in the corner  — [{"h":504,"statusBottom":74,"gapToUndo":8,"undoCorner":true,"undoBelow":true},{"h":504,"statusBottom":74,"gapToUndo":8,"undoCorner":true,"undoBelow":true},{"h":353,"statusBottom":74,"gapToUndo":8,"undoCorner":true,"undoBelow":true},{"h":371,"statusBottom":74,"gapToUndo":8,"undoCorner":true,"undoBelow":true},{"h":384,"statusBottom":74,"gapToUndo":8,"undoCorner":true,"undoBelow":true},{"h":384,"statusBottom":74,"gapToUndo":8,"undoCorner":true,"undoBelow":true},{"h":412,"statusBottom":74,"gapToUndo
+PASS [3] en: a past day's total is not labelled today  — THIS DAY
+PASS [3] en 420: no page errors
+PASS [3] bn 1280px: 8 record cards, all the same height; status line at the bottom; Undo in the corner  — [{"h":592,"statusBottom":87,"gapToUndo":9,"undoCorner":true,"undoBelow":true},{"h":592,"statusBottom":87,"gapToUndo":9,"undoCorner":true,"undoBelow":true},{"h":592,"statusBottom":87,"gapToUndo":9,"undoCorner":true,"undoBelow":true},{"h":592,"statusBottom":87,"gapToUndo":9,"undoCorner":true,"undoBelow":true},{"h":592,"statusBottom":87,"gapToUndo":9,"undoCorner":true,"undoBelow":true},{"h":592,"statusBottom":87,"gapToUndo":9,"undoCorner":true,"undoBelow":true},{"h":592,"statusBottom":87,"gapToUndo
+PASS [3] bn: a past day's total is not labelled today  — এই দিনে মোট
+PASS [3] bn 1280: no page errors
+PASS [3] bn 1920px: 8 record cards, all the same height; status line at the bottom; Undo in the corner  — [{"h":656,"statusBottom":96,"gapToUndo":10,"undoCorner":true,"undoBelow":true},{"h":656,"statusBottom":96,"gapToUndo":10,"undoCorner":true,"undoBelow":true},{"h":656,"statusBottom":96,"gapToUndo":10,"undoCorner":true,"undoBelow":true},{"h":656,"statusBottom":96,"gapToUndo":10,"undoCorner":true,"undoBelow":true},{"h":656,"statusBottom":96,"gapToUndo":10,"undoCorner":true,"undoBelow":true},{"h":656,"statusBottom":96,"gapToUndo":10,"undoCorner":true,"undoBelow":true},{"h":656,"statusBottom":96,"gap
+PASS [3] bn: a past day's total is not labelled today  — এই দিনে মোট
+PASS [3] bn 1920: no page errors
+PASS [3] bn 420px: 8 record cards; status line at the bottom; Undo in the corner  — [{"h":475,"statusBottom":74,"gapToUndo":8,"undoCorner":true,"undoBelow":true},{"h":475,"statusBottom":74,"gapToUndo":8,"undoCorner":true,"undoBelow":true},{"h":342,"statusBottom":74,"gapToUndo":8,"undoCorner":true,"undoBelow":true},{"h":342,"statusBottom":74,"gapToUndo":8,"undoCorner":true,"undoBelow":true},{"h":355,"statusBottom":74,"gapToUndo":8,"undoCorner":true,"undoBelow":true},{"h":360,"statusBottom":74,"gapToUndo":8,"undoCorner":true,"undoBelow":true},{"h":397,"statusBottom":74,"gapToUndo
+PASS [3] bn: a past day's total is not labelled today  — এই দিনে মোট
+PASS [3] bn 420: no page errors
+PASS [4] en: astrolabe line in sentence case with a true minus: "Sun −78° · Az 278° · Moon 7° · 67% · Waning gibbous · Noon 11:46"  — Sun −78° · Az 278° · Moon 7° · 67% · Waning gibbous · Noon 11:46
+PASS [4] en: letter spacing normal/0, no text-transform, the app font  — {"t":"Sun −78° · Az 278° · Moon 7° · 67% · Waning gibbous · Noon 11:46","ls":"normal","tt":"none","ff":"\"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", Amiri, system-ui, sans-serif","app":"\"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", \"Amiri\", system-ui, sans-serif"}
+PASS [4] bn: astrolabe line in sentence case with a true minus: "সূর্য −৭৮° · দিগন্ত ২৭৮° · চাঁদ ৭° · ৬৭% · ক্ষীয়মাণ, প্রায় পূর্ণ · মধ্যাহ্ন ১১:৪৬"  — সূর্য −৭৮° · দিগন্ত ২৭৮° · চাঁদ ৭° · ৬৭% · ক্ষীয়মাণ, প্রায় পূর্ণ · মধ্যাহ্ন ১১:৪৬
+PASS [4] bn: letter spacing normal/0, no text-transform, the app font  — {"t":"সূর্য −৭৮° · দিগন্ত ২৭৮° · চাঁদ ৭° · ৬৭% · ক্ষীয়মাণ, প্রায় পূর্ণ · মধ্যাহ্ন ১১:৪৬","ls":"normal","tt":"none","ff":"\"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", Amiri, system-ui, sans-serif","app":"\"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", \"Amiri\", system-ui, sans-serif"}
+PASS [4] en: all 21 bundled font families load and draw their own glyphs  — []
+PASS [4] bn: all 21 bundled font families load and draw their own glyphs  — []
+PASS [4] en font=lora: the clock and the astrolabe line use Lora  — {"app":"Lora, \"Hind Siliguri\", \"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", Amiri, system-ui, sans-serif","pos":"Lora, \"Hind Siliguri\", \"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", Amiri, system-ui, sans-serif"}
+PASS [4] en font=inter: the clock and the astrolabe line use Inter  — {"app":"Inter, \"Hind Siliguri\", \"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", Amiri, system-ui, sans-serif","pos":"Inter, \"Hind Siliguri\", \"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", Amiri, system-ui, sans-serif"}
+PASS [4] bn font=kalpurush: the clock and the astrolabe line use Kalpurush  — {"app":"Kalpurush, \"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", Amiri, system-ui, sans-serif","pos":"Kalpurush, \"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", Amiri, system-ui, sans-serif"}
+PASS [4] bn font=tiro: the clock and the astrolabe line use Tiro Bangla  — {"app":"\"Tiro Bangla\", \"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", Amiri, system-ui, sans-serif","pos":"\"Tiro Bangla\", \"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", Amiri, system-ui, sans-serif"}
+PASS [4] en font=kalpurush: the clock and the astrolabe line use Kalpurush  — {"app":"Kalpurush, \"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", Amiri, system-ui, sans-serif","pos":"Kalpurush, \"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", Amiri, system-ui, sans-serif"}
+PASS [4] bn font=manrope: the clock and the astrolabe line use Manrope  — {"app":"Manrope, \"Hind Siliguri\", \"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", Amiri, system-ui, sans-serif","pos":"Manrope, \"Hind Siliguri\", \"Segoe UI Variable\", \"Segoe UI\", \"Nirmala UI\", Amiri, system-ui, sans-serif"}
+PASS [5] en: ticking the recovered Isha Sunnah/Nafl saves them to the record at once (no Mark Complete), marked late  — {"clicked":3,"s":{"isha_after":true},"n":{"isha_before":true,"isha_nafl":true},"late":{"nafl:isha_before":true,"sunnah:isha_after":true,"nafl:isha_nafl":true}}
+PASS [5] en: a tick saved by this recovery can be taken back on the same card  — {"isha_nafl":true}
+PASS [5] en: the Prayer record page lists the recovered Sunnah with "recorded after its time"  — OBLIGATORY PRAYER Isha Glorify your Lord with praise, and in the hours of the night. Qur’an 20:130 Isha Rak‘ahs: 4 Sunnah ghayr mu’akkadah + 4 Fard + 2 Sunnah mu’akkadah + 3 Witr wajib In Hanafi practice, pray four Fard, two regular Sunnah, then three Witr (wajib). The earlier four Sunnah are ghay
+PASS [5] en: the week view counts it (Monday, 23 November 2026: 5/5 Fard, Sunnah 1/5, Nafl 1/5, voluntary 0/5)  — Monday, 23 November 2026: 5/5 Fard, Sunnah 1/5, Nafl 1/5, voluntary 0/5 | Monday, 23 November 2026: 5/5 Fard, Sunnah 1/5, Nafl 1/5, voluntary 0/5
+PASS [5] en: a recovered Duha tick is in the record (2 rak‘ahs, late) and survives a restart without Mark Complete  — {"v":{"duha":true},"k":{"duha":2},"late":{"sunnah:isha_after":true,"nafl:isha_nafl":true,"voluntary:duha":true}}
+PASS [5] en: Mark Complete closes the recovered card and keeps what was saved  — {"closed":{"voluntary:duha":true},"rakahs":{"duha":2},"stillOpen":[]}
+PASS [5] en: "+2 rak‘ahs" on a recovered Other voluntary card saves 4 rak‘ahs at once, marked late  — {"o":4,"e":[{"at":null,"rakahs":4}]}
+PASS [5] en: Mark Complete there does not add the rak‘ahs twice  — {"o":4,"e":[{"at":null,"rakahs":4}]}
+PASS [5] en: no page errors
+PASS [5] en: recovery offers the Sunnah of today's Fajr once its card is closed  — parts|fajr|2026-11-24
+PASS [5] en: and the Fajr Sunnah is recorded at once, marked late  — {"fard":{"fajr":true},"closed":{"fard:fajr":true},"voluntary":{},"sunnah":{"fajr_before":true},"late":{"sunnah:fajr_before":true}}
+PASS [5] en today: no page errors
+PASS [5] bn: ticking the recovered Isha Sunnah/Nafl saves them to the record at once (no Mark Complete), marked late  — {"clicked":3,"s":{"isha_after":true},"n":{"isha_before":true,"isha_nafl":true},"late":{"nafl:isha_before":true,"sunnah:isha_after":true,"nafl:isha_nafl":true}}
+PASS [5] bn: a tick saved by this recovery can be taken back on the same card  — {"isha_nafl":true}
+PASS [5] bn: the Prayer record page lists the recovered Sunnah with "সময়ের পরে রেকর্ড"  — ফরজ ইশা তোমার রবের প্রশংসাসহ তাসবিহ করো, আর রাতের প্রহরগুলোতেও। কুরআন ২০:১৩০ ইশা রাকাত: ৪ রাকাত সুন্নাতে গায়রে মুয়াক্কাদা + ৪ রাকাত ফরজ + ২ রাকাত সুন্নাতে মুয়াক্কাদা + ৩ রাকাত ওয়াজিব বিতর হানাফি মতে চার রাকাত ফরজ, দুই রাকাত সুন্নাত এবং তিন রাকাত ওয়াজিব বিতর আদায় করুন। তবে মুসল্লিরা ছাড়া, য
+PASS [5] bn: the week view counts it (সোমবার, ২৩ নভেম্বর, ২০২৬: ৫/৫ ফরজ, সুন্নাত ১/৫, নফল ১/৫, নফল ইভেন্ট ০/৫)  — সোমবার, ২৩ নভেম্বর, ২০২৬: ৫/৫ ফরজ, সুন্নাত ১/৫, নফল ১/৫, নফল ইভেন্ট ০/৫ | সোমবার, ২৩ নভেম্বর, ২০২৬: ৫/৫ ফরজ, সুন্নাত ১/৫, নফল ১/৫, নফল ইভেন্ট ০/৫
+PASS [5] bn: a recovered Duha tick is in the record (2 rak‘ahs, late) and survives a restart without Mark Complete  — {"v":{"duha":true},"k":{"duha":2},"late":{"sunnah:isha_after":true,"nafl:isha_nafl":true,"voluntary:duha":true}}
+PASS [5] bn: Mark Complete closes the recovered card and keeps what was saved  — {"closed":{"voluntary:duha":true},"rakahs":{"duha":2},"stillOpen":[]}
+PASS [5] bn: "+2 rak‘ahs" on a recovered Other voluntary card saves 4 rak‘ahs at once, marked late  — {"o":4,"e":[{"at":null,"rakahs":4}]}
+PASS [5] bn: Mark Complete there does not add the rak‘ahs twice  — {"o":4,"e":[{"at":null,"rakahs":4}]}
+PASS [5] bn: no page errors
+PASS [5] bn: recovery offers the Sunnah of today's Fajr once its card is closed  — parts|fajr|2026-11-24
+PASS [5] bn: and the Fajr Sunnah is recorded at once, marked late  — {"fard":{"fajr":true},"closed":{"fard:fajr":true},"voluntary":{},"sunnah":{"fajr_before":true},"late":{"sunnah:fajr_before":true}}
+PASS [5] bn today: no page errors
+PASS [6] the app joins part1 + part2, checks length and SHA-256, and uses the precise kernel (crescent label shown)  — {"ready":true,"label":"Predicted by crescent visibility","parts":["ephemeris/part1/de442s.bsp.001","ephemeris/part2/de442s.bsp.002"],"resources":["/ephemeris/part1/de442s.bsp.001","/ephemeris/part2/de442s.bsp.002"]}
+PASS [6] a joined file with the right length but wrong bytes fails the SHA-256 check  — {"len":32701440,"hashOk":false}
+PASS [6] kernel: no page errors
+PASS [7] en: version label v3.0.8  — v3.0.8
+PASS [7] bn: version label v৩.০.৮  — v৩.০.৮
+PASS [8] en: pressing Ignore plays one reversed tick (quiet start, loud end: head 4.51e-28 < tail 5.97e-2)  — [{"n":6290,"head":4.513932254002391e-28,"tail":0.059732385032152044}]
+PASS [8] en: Ignore still hides the card (sound on)
+PASS [8] en sound true: no page errors
+PASS [8] en: with sounds off, Ignore is silent  — []
+PASS [8] en: Ignore still hides the card (sound off)
+PASS [8] en sound false: no page errors
+PASS [8] bn: pressing Ignore plays one reversed tick (quiet start, loud end: head 1.32e-32 < tail 5.79e-2)  — [{"n":6169,"head":1.3249838502667197e-32,"tail":0.05789885321196392}]
+PASS [8] bn: Ignore still hides the card (sound on)
+PASS [8] bn sound true: no page errors
+PASS [8] bn: with sounds off, Ignore is silent  — []
+PASS [8] bn: Ignore still hides the card (sound off)
+PASS [8] bn sound false: no page errors
+
+123 passed, 0 failed

@@ -1,0 +1,11 @@
+SWEEP 71 configurations, 382 views/screenshots; findings {"contrast":1}; unique 1
+PASS [S] sweep: no overflow findings in 382 views
+PASS [S] sweep: no clip findings in 382 views
+PASS [S] sweep: no midword findings in 382 views
+PASS [S] sweep: no outside findings in 382 views
+FAIL [S] sweep: no contrast findings in 382 views  — p.ref-guide 2.98:1 measured "On Friday, the congregational Jumu‘ah prayer repla" @countdown-768-en-n-Ivory-plex
+PASS [S] sweep: no nav findings in 382 views
+PASS [S] sweep: no pageerror findings in 382 views
+
+6 passed, 1 failed
+EXIT 1
